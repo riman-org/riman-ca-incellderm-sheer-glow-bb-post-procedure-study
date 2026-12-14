@@ -862,5 +862,9 @@
       "conclusion": "L'INCELLDERM Sheer Glow BB démontre une élégance texturale supérieure et des capacités d'apaisement immédiat, ce qui en fait une option viable pour les soins post-procédure sur les marchés canadiens humides. Cependant, son potentiel commercial est sévèrement contraint par une gamme inadéquate de teintes et l'absence de protection solaire, résultant en un NPS profondément négatif (-71,0). Les interventions stratégiques doivent se concentrer sur l'élargissement de l'inclusivité des couleurs et l'intégration de l'SPF pour s'aligner sur les attentes de Santé Canada et la demande des consommateurs. Sans ces ajustements, même des ingrédients performants comme le Glutathion et le Giant BYoungPool Leaf Water ne peuvent pas surmonter les obstacles fondamentaux d'utilisabilité identifiés dans cette étude.",
       "references": []
     }
+  },
+  "dois": {
+    "kaggle": "10.34740/kaggle/dsv/22383536",
+    "huggingface": "10.57967/hf/11688"
   }
 }
